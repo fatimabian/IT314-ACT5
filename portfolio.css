@@ -1,0 +1,343 @@
+/* ================= Global ================= */
+body {
+  background-color: #1B263B; /* dark base */
+  color: #E0E1DD;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= Navbar ================= */
+.navbar {
+  background-color: #0D1B2A; /* dark nav */
+}
+.navbar .nav-link {
+  color: #E0E1DD !important;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #778DA9 !important;
+}
+.navbar-brand {
+  color: #E0E1DD !important;
+  font-weight: bold;
+}
+
+/* ================= Home ================= */
+#home {
+  background: linear-gradient(to bottom, #415A77, #1B263B);
+  color: #E0E1DD;
+}
+.profile-img {
+  max-width: 100%;
+  height: auto;
+  max-height: 450px;
+  border: 3px solid #415A77;
+  border-radius: 12px;
+}
+
+/* ================= Modal ================= */
+.modal-content {
+  background-color: #ffffff; /* white background */
+  color: #000000; /* black text */
+  border-radius: 15px;
+  border: 2px solid #415A77; /* blue border */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+  border-bottom: 1px solid #415A77;
+  background-color: #E0E1DD; /* light gray header */
+  color: #000000; /* black title */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.modal-title {
+  font-weight: bold;
+}
+
+.modal-body label {
+  color: #000000; /* black labels */
+}
+
+.modal-body input,
+.modal-body textarea {
+  background-color: transparent; /* no fill */
+  border: 2px solid #415A77; /* blue border */
+  color: #000000; /* black text */
+  border-radius: 8px;
+  padding: 0.6rem;
+}
+
+.modal-body input::placeholder,
+.modal-body textarea::placeholder {
+  color: #778DA9; /* subtle placeholder */
+}
+
+.modal-footer {
+  border-top: 1px solid #415A77;
+  background-color: #E0E1DD; /* light footer */
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+/* Buttons inside modal */
+.modal-footer .btn-secondary {
+  background-color: transparent;
+  border: 1px solid #415A77;
+  color: #415A77;
+  transition: all 0.3s ease;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #415A77;
+  color: #ffffff;
+}
+
+.modal-footer .btn-success {
+  background-color: #415A77;
+  border: none;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.modal-footer .btn-success:hover {
+  background-color: #778DA9;
+  color: #0D1B2A;
+}
+
+
+/* ================= About ================= */
+#about {
+  background-color: #E0E1DD; /* light contrast */
+  color: #0D1B2A;
+}
+.about-card {
+  background-color: transparent;
+  border: 2px solid #415A77;
+  border-radius: 15px;
+  color: #0D1B2A;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.about-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= Skills ================= */
+#skills {
+  background-color: #415A77;
+  color: #E0E1DD;
+}
+#skills h2, /* Skills Section Title */
+#skills h3 { /* Subtitles like Technical Skills, Soft Skills */
+  color: #000000; /* black */
+}
+.skill-card {
+  background-color: #1B263B;
+  border: none;
+  border-radius: 15px;
+  text-align: center;
+  color: #E0E1DD;
+  transition: transform 0.3s, box-shadow 0.3s;
+  min-height: 300px;
+}
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+.skill-card i {
+  color: #0D1B2A; /* dark icons for contrast */
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ================= Projects ================= */
+#projects {
+  background-color: #E0E1DD;
+  color: #0D1B2A;
+}
+#projects .container-fluid {
+  border: 2px solid #415A77;   /* border around the section */
+  border-radius: 12px;
+  padding: 2rem;
+  background-color: #F8F9FA;   /* subtle light background */
+}
+
+#projects h1 {
+  color: #0D1B2A;
+}
+
+.section-divider {
+  border-top: 2px solid #415A77;
+  margin: 1.5rem 0;   /* smaller gap */
+}
+
+
+.carousel-container {
+  position: relative;
+  height: calc(380px + 100px);
+  overflow: hidden; /* ✅ hides cards outside left and right */
+  width: 100%;      /* make sure it stays inside container-fluid */
+}
+
+.carousel-card {
+  position: absolute;
+  width: 280px;
+  background-color: transparent;
+  border: 2px solid #415A77;
+  border-radius: 15px;
+  text-align: center;
+  padding: 1.2rem;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  transform-origin: center center;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+  color: #0D1B2A;
+}
+.carousel-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+.carousel-card h5 {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;   /* smaller heading */
+  font-weight: bold;
+}
+.carousel-card p {
+  font-size: 0.75rem;   /* smaller text */
+  line-height: 1.2;
+  margin: 0.2rem 0;
+}
+
+.carousel-card p:first-of-type {
+  margin-bottom: 0.6rem; /* extra space after description */
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #778DA9;
+  color: #0D1B2A;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.3s;
+}
+.carousel-btn:hover {
+  background-color: #415A77;
+  color: #E0E1DD;
+}
+.carousel-btn.prev {
+  left: 15px;
+}
+.carousel-btn.next {
+  right: 15px;
+}
+
+/* ================= Contact ================= */
+#contact {
+  background-color: #415A77;
+  color: #000000; /* all text inside Contact Me is black */
+  padding: 2rem 0;
+}
+#contact h2,
+#contact p,
+#contact label {
+  color: #000000; /* ensures headings and labels are black */
+}
+#contact input,
+#contact textarea {
+  background-color: #ffffff;
+  border: 1px solid #415A77;
+  color: #0D1B2A;
+  border-radius: 6px;
+  padding: 0.8rem;
+}
+#contact input::placeholder,
+#contact textarea::placeholder {
+  color: #778DA9;
+}
+#contact button[type="submit"] {
+  background-color: #0D1B2A;
+  color: #E0E1DD;
+  border: none;
+  font-size: 1rem;
+  padding: 0.6rem 2rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+#contact button[type="submit"]:hover {
+  background-color: #778DA9;
+  color: #0D1B2A;
+}
+
+/* ================= Footer ================= */
+footer {
+  background-color: #0D1B2A; /* matches navbar */
+  color: #E0E1DD;
+  padding: 1rem 0;
+  text-align: center;
+}
+footer a {
+  color: #778DA9;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #E0E1DD;
+}
+
+/* ================= Media Queries ================= */
+
+/* Small devices (phones) */
+@media (max-width: 576px) {
+  .profile-img {
+    max-height: 250px;
+  }
+  .about-card,
+  .skill-card {
+    margin-bottom: 1.5rem;
+  }
+  .carousel-card {
+    width: 85%;
+    left: 50% !important;
+    transform: translateX(-50%) scale(1) !important;
+    position: relative;
+    margin: 1rem auto;
+  }
+  .carousel-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1.2rem;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 577px) and (max-width: 992px) {
+  .profile-img {
+    max-height: 350px;
+  }
+  .carousel-card {
+    width: 70%;
+    left: 50% !important;
+    transform: translateX(-50%) scale(1) !important;
+    position: relative;
+    margin: 1rem auto;
+  }
+}
+
+/* Large devices (desktops) */
+@media (min-width: 993px) {
+  .carousel-card {
+    width: 280px;
+  }
+}
